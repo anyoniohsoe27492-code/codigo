@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Restaurant Ordering System - La Placita</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>La Placita</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#cart">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to La Placita!</h2>
+        <p>Order your favorite dishes with just a scan!</p>
+        <button id="order-button">Start Ordering</button>
+    </section>
+
+    <section id="categories">
+        <h2>Categories</h2>
+        <div class="category-list">
+            <div class="category">Appetizers</div>
+            <div class="category">Main Courses</div>
+            <div class="category">Desserts</div>
+        </div>
+    </section>
+
+    <section id="products">
+        <h2>Products</h2>
+        <div class="product-list">
+            <div class="product" data-price="10">
+                <h3>Burger</h3>
+                <p>$10</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product" data-price="8">
+                <h3>Pizza</h3>
+                <p>$8</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product" data-price="5">
+                <h3>Soda</h3>
+                <p>$5</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="cart" class="floating-cart">
+        <h2>Your Cart</h2>
+        <div id="cart-items"></div>
+        <p>Total: <span id="cart-total">$0</span></p>
+        <button id="checkout-button">Checkout</button>
+        <button id="clear-cart">Clear Cart</button>
+    </div>
+
+    <div id="modal-cart-details" class="modal">
+        <div class="modal-content">
+            <span class="close" id="close-modal">&times;</span>
+            <h2>Cart Details</h2>
+            <p id="modal-details"></p>
+        </div>
+    </div>
+
+    <div id="modal-notes" class="modal">
+        <div class="modal-content">
+            <span class="close" id="close-notes">&times;</span>
+            <h2>Additional Notes</h2>
+            <textarea id="additional-notes"></textarea>
+            <button id="save-notes">Save Notes</button>
+        </div>
+    </div>
+</body>
+</html>
